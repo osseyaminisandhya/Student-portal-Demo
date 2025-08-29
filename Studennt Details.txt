@@ -1,0 +1,4 @@
+Studennt Details:
+Name
+Course
+College
